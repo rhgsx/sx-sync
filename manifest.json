@@ -1,0 +1,9 @@
+{
+  "id": "sx-sync",
+  "name": "sxSync",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Universal Yjs + S3 vault sync and remote Quartz v4 publishing across Desktop, Mobile, and Web.",
+  "author": "Obsidian Web",
+  "isDesktopOnly": false
+}
