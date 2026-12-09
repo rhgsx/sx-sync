@@ -1,7 +1,7 @@
 {
   "id": "sx-sync",
   "name": "sxSync",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "minAppVersion": "1.5.0",
   "description": "Universal Yjs + S3 vault sync and remote publishing across Desktop, Mobile, and Web.",
   "author": "Obsidian Web",
